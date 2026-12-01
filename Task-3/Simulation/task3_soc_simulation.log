@@ -1,0 +1,14 @@
+VCD info: dumpfile gpio_soc.vcd opened for output.
+GPIO DATA WRITE = 12345678
+GPIO OUTPUT READ = 12345678
+OUTPUT TEST PASSED
+GPIO INPUT READ = 00000000
+INPUT TEST PASSED
+--------------------------------
+TASK-3 SOC DEBUG
+PC             = 000000f8
+GPIO DATA REG  = 12345678
+GPIO DIR REG   = 00000000
+GPIO OUTPUT    = 00000000
+LEDS           = 00000
+--------------------------------
